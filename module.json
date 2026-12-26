@@ -1,0 +1,149 @@
+{
+  "id": "beckadesigns-12-day-advent-2026",
+  "title": "BeckaDesigns 12 Day Advent 2026",
+  "version": "1.0.0",
+  "manifest": "https://github.com/BeckaDesignsCartographyCats/beckadesigns-12-day-advent-2026/releases/latest/download/module.json",
+  "download": "https://github.com/BeckaDesignsCartographyCats/beckadesigns-12-day-advent-2026/releases/download/1.0.0/module.zip",
+   "url": "https://www.patreon.com/cw/BeckaDesignsCartographyCats",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "description": "<p>Happy Holidays from all us here at BeckaDesigns. Please enjoy this curated 12 Day Map and creature module to celebrate the season!</p>",
+  "authors": [
+    {
+      "name": "Becka_Tigeress",
+      "url": "https://beccaschneller.wixsite.com/tigeressdesigns",
+      "discord": "beckatigeress4184",
+      "flags": {}
+    },
+    {
+      "name": "Garrus_2",
+      "url": "https://www.patreon.com/cw/BeckaDesignsCartographyCats",
+      "discord": "Garrus_2",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "maps",
+      "label": "Maps",
+      "banner": "modules/beckadesigns-12-day-advent-2026/assets/banner/Tiers Foundry Arctic.jpg",
+      "path": "packs/maps",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "journals",
+      "label": "Journals/Large Maps",
+      "banner": "modules/beckadesigns-12-day-advent-2026/assets/banner/Tiers Foundry Arctic.jpg",
+      "path": "packs/journals",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "creature",
+      "label": "Holiday Creature",
+      "banner": "modules/beckadesigns-12-day-advent-2026/assets/banner/Tiers Foundry Arctic.jpg",
+      "path": "packs/creature",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {}
+    },
+    {
+      "name": "abilities",
+      "label": "Holiday Creature Abilities",
+      "banner": "modules/beckadesigns-12-day-advent-2026/assets/banner/Tiers Foundry Arctic.jpg",
+      "path": "packs/abilities",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {}
+    }
+  ],
+   "packFolders": [
+    {
+      "name": "BeckaDesigns 12 Day Advent",
+      "sorting": "m",
+      "color": "#00873E",
+      "packs": [],
+      "folders": [
+        {
+          "name": "12 Day Advent Maps",
+          "sorting": "a",
+          "color": "#1FD537",
+          "packs": [
+            "maps"
+          ],
+          "folders": []
+        },
+        {
+          "name": "Holiday Creature",
+          "sorting": "a",
+          "color": "#1FD537",
+          "packs": [
+            "creature",
+            "abilities"
+          ],
+          "folders": []
+        },
+        {
+          "name": "Map Journals and Large Map",
+          "sorting": "a",
+          "color": "#1FD537",
+          "packs": [
+            "journals"
+          ],
+          "folders": []
+        }
+      ]
+    }
+  ],
+  "relationships": {
+    "recommends": [
+      {
+        "id": "gAudioBundle-1",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "gAudioBundle-2",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "gAudioBundle-3",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "gAudioBundle-4",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "fxmaster",
+        "type": "module",
+        "compatibility": {}
+      }
+    ]
+  }
+}
